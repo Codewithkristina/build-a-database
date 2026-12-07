@@ -1,0 +1,15 @@
+[project]
+name = "kvstore"
+version = "1.0.0"
+description = "Simple persistent key-value store (CSCE 4350 Build a Database)"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
